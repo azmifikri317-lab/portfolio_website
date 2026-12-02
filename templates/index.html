@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | Muhammad Azmi Fikri</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Hubungkan CSS Flask -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}?v=3">
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <h2 class="logo">
+            Portfolio<span>.</span>
+        </h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+<li>
+    <a href="/" class="refresh-btn">
+        <i>↻</i> Refresh
+    </a>
+</li>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <!-- INFORMASI DIRI -->
+        <div class="hero-text">
+
+            <p class="welcome">
+                HELLO, WELCOME TO MY WEBSITE
+            </p>
+
+            <h1>
+                Halo, Saya <br>
+                <span>Muhammad Azmi Fikri</span>
+            </h1>
+
+            <h3>
+                 Web Developer
+            </h3>
+
+            <p class="description">
+                Saya adalah seseorang yang memiliki ketertarikan
+                pada dunia teknologi, pemrograman, dan pengembangan
+                website. Saya senang mempelajari hal baru serta
+                mengembangkan solusi digital yang kreatif dan inovatif.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn">
+                    Lihat Proyek Saya
+                </a>
+
+                <a href="#contact" class="btn-outline">
+                    Hubungi Saya
+                </a>
+
+            </div>
+
+            <!-- SOCIAL MEDIA -->
+            <div class="social-links">
+
+                <a href="https://github.com/" target="_blank">
+                    GitHub
+                </a>
+
+                <a href="https://linkedin.com/" target="_blank">
+                    LinkedIn
+                </a>
+
+                <a href="https://instagram.com/" target="_blank">
+                    Instagram
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOTO PROFIL -->
+        <div class="hero-image">
+
+            <div class="image-container">
+
+                <img
+                    src="{{ url_for('static', filename='images/profile.jpeg') }}"
+                    alt="Foto Profil Muhammad Azmi Fikri"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="content-section" id="about">
+
+        <p class="section-label">GET TO KNOW ME</p>
+
+        <h2>Tentang <span>Saya</span></h2>
+
+        <p>
+            Saya memiliki minat dalam bidang teknologi informasi,
+            khususnya pemrograman Python dan pengembangan website.
+            Saya terus belajar untuk meningkatkan kemampuan dan
+            menghasilkan karya digital yang bermanfaat.
+        </p>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="content-section" id="projects">
+
+        <p class="section-label">MY WORK</p>
+
+        <h2>Proyek <span>Saya</span></h2>
+
+        <div class="project-card">
+
+            <h3>Website Portofolio</h3>
+
+            <p>
+                Website pribadi yang dibangun menggunakan Python,
+                Flask, HTML, CSS, dan JavaScript.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="content-section" id="contact">
+
+        <p class="section-label">GET IN TOUCH</p>
+
+        <h2>Hubungi <span>Saya</span></h2>
+
+        <p>
+            Terima kasih sudah mengunjungi website portofolio saya.
+            Silakan hubungi saya untuk berdiskusi atau berkolaborasi.
+        </p>
+
+        <!-- Ganti dengan email Anda -->
+       <a
+    href="https://mail.google.com/mail/?view=cm&fs=1&to=fikriazmi09@gmail.com&su=Pesan%20dari%20Website%20Portofolio&body=Halo%20Muhammad%20Azmi%20Fikri,%20saya%20ingin%20menghubungi%20Anda."
+    target="_blank"
+    class="btn">
+    Kirim Email
+</a>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Muhammad Azmi Fikri. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
