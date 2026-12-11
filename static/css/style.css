@@ -282,9 +282,9 @@ button {
     position: relative;
     z-index: 1;
     display: grid;
-    grid-template-columns: minmax(0, 1.28fr) minmax(0, 0.82fr);
+    grid-template-columns: minmax(0, 1.38fr) minmax(0, 0.72fr);
     align-items: center;
-    gap: clamp(40px, 6vw, 96px);
+    gap: clamp(36px, 5vw, 84px);
 }
 
 .eyebrow-row {
@@ -495,30 +495,32 @@ button {
 .editorial-frame {
     position: relative;
     width: 100%;
-    max-width: 420px;
+    max-width: 300px;
 }
 
 .frame-offset {
     position: absolute;
-    top: 16px;
-    right: -16px;
-    bottom: 34px;
-    left: 16px;
+    top: 12px;
+    right: -12px;
+    bottom: 32px;
+    left: 12px;
     border: 1px solid var(--hairline-strong);
+    border-radius: 18px;
     pointer-events: none;
     transition: transform 0.6s var(--ease-editorial);
 }
 
 .editorial-frame:hover .frame-offset {
-    transform: translate(-4px, -4px);
+    transform: translate(-3px, -3px);
 }
 
 .image-container {
     position: relative;
     width: 100%;
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 4 / 5;
     background-color: var(--bg-burgundy-deep);
-    border: 1px solid var(--hairline);
+    border: 1px solid rgba(212, 189, 174, 0.28);
+    border-radius: 18px;
     overflow: hidden;
 }
 
@@ -1073,13 +1075,18 @@ html.js-ready .reveal-image.is-loaded {
     }
 
     .editorial-frame {
-        max-width: 340px;
+        max-width: 245px;
     }
 
     .frame-offset {
-        top: 12px;
-        right: -12px;
-        left: 12px;
+        top: 10px;
+        right: -10px;
+        left: 10px;
+        border-radius: 16px;
+    }
+
+    .image-container {
+        border-radius: 16px;
     }
 
     .discipline-grid {
@@ -1112,7 +1119,7 @@ html.js-ready .reveal-image.is-loaded {
     }
 
     .editorial-frame {
-        max-width: 280px;
+        max-width: 210px;
     }
 
     .contact-cta-row {
