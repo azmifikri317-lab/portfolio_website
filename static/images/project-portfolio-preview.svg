@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="previewTitle">
+  <title id="previewTitle">Editorial Preview — Website Portofolio Muhammad Azmi Fikri</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#100D0D"/>
+      <stop offset="65%" stop-color="#181212"/>
+      <stop offset="100%" stop-color="#35171D"/>
+    </linearGradient>
+    <radialGradient id="wineGlow" cx="0.78" cy="0.38" r="0.55">
+      <stop offset="0%" stop-color="#54242B" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#100D0D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plateGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#35171D"/>
+      <stop offset="100%" stop-color="#181212"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#bgGrad)"/>
+  <rect width="960" height="600" fill="url(#wineGlow)"/>
+
+  <!-- Outer editorial frame -->
+  <rect x="32" y="32" width="896" height="536" fill="none" stroke="#D4BDAE" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Top masthead bar -->
+  <line x1="32" y1="88" x2="928" y2="88" stroke="#D4BDAE" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="64" y="66" fill="#E8E0DA" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="1">Portfolio<tspan fill="#D4BDAE">.</tspan></text>
+  <text x="620" y="64" fill="#BDA99B" font-family="Arial, sans-serif" font-size="10" letter-spacing="3">HOME   ABOUT   PROJECTS   CONTACT</text>
+
+  <!-- Left editorial typography column -->
+  <line x1="64" y1="158" x2="108" y2="158" stroke="#D4BDAE" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="122" y="162" fill="#D4BDAE" font-family="Arial, sans-serif" font-size="10" letter-spacing="3.5">WEB DEVELOPER</text>
+
+  <text x="64" y="242" fill="#D4BDAE" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="44">Halo, Saya</text>
+  <text x="64" y="302" fill="#E8E0DA" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="600">Muhammad</text>
+  <text x="64" y="358" fill="#E8E0DA" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="600">Azmi Fikri</text>
+
+  <line x1="64" y1="392" x2="492" y2="392" stroke="#D4BDAE" stroke-opacity="0.2" stroke-width="1"/>
+  <rect x="64" y="418" width="290" height="4" fill="#BDA99B" fill-opacity="0.35"/>
+  <rect x="64" y="434" width="240" height="4" fill="#BDA99B" fill-opacity="0.25"/>
+  <rect x="64" y="450" width="190" height="4" fill="#BDA99B" fill-opacity="0.18"/>
+
+  <!-- CTA blocks -->
+  <rect x="64" y="484" width="150" height="36" fill="#54242B" stroke="#D4BDAE" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="88" y="506" fill="#E8E0DA" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">LIHAT PROYEK</text>
+  <rect x="230" y="484" width="136" height="36" fill="none" stroke="#D4BDAE" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="252" y="506" fill="#D4BDAE" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">HUBUNGI SAYA</text>
+
+  <!-- Right portrait plate -->
+  <rect x="596" y="138" width="276" height="360" fill="none" stroke="#D4BDAE" stroke-opacity="0.32" stroke-width="1"/>
+  <rect x="580" y="122" width="276" height="360" fill="url(#plateGrad)" stroke="#D4BDAE" stroke-opacity="0.22" stroke-width="1"/>
+  <circle cx="718" cy="260" r="46" fill="none" stroke="#D4BDAE" stroke-opacity="0.3" stroke-width="1"/>
+  <path d="M642 420 C642 356, 794 356, 794 420" fill="none" stroke="#D4BDAE" stroke-opacity="0.26" stroke-width="1"/>
+  <text x="612" y="460" fill="#BDA99B" font-family="Arial, sans-serif" font-size="9" letter-spacing="2.8">FLASK · JINJA2 · CSS · JS</text>
+  <text x="720" y="528" fill="#D4BDAE" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18">Edition 2026</text>
+</svg>
+
