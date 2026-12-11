@@ -14,8 +14,10 @@
     var navLinks = document.querySelectorAll('.nav-link');
 
     /* ----------------------------------------------------------------------
-       Header scroll state
+       Header scroll state & back-to-top
     ---------------------------------------------------------------------- */
+    var backToTopLink = document.querySelector('.back-to-top');
+
     function updateHeaderState() {
         if (!header) return;
         header.classList.toggle('is-scrolled', window.scrollY > 24);
@@ -23,6 +25,16 @@
 
     updateHeaderState();
     window.addEventListener('scroll', updateHeaderState, { passive: true });
+
+    if (backToTopLink) {
+        backToTopLink.addEventListener('click', function (event) {
+            event.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: prefersReducedMotion ? 'auto' : 'smooth'
+            });
+        });
+    }
 
     /* ----------------------------------------------------------------------
        Mobile navigation drawer

@@ -52,9 +52,13 @@ body {
     background-color: var(--bg-primary);
     color: var(--text-ivory);
     min-height: 100vh;
-    overflow-x: hidden;
+    overflow-x: clip;
     line-height: 1.7;
     font-weight: 400;
+}
+
+section[id] {
+    scroll-margin-top: 84px;
 }
 
 img {
